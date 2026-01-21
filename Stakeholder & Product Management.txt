@@ -1,0 +1,14 @@
+5. Stakeholder & Product Management
+
+B2B Strategy: Provide a "Partner Portal" with Open APIs (Swagger/OpenAPI) so existing theater chains can sync their local POS (Point of Sale) systems with the platform via Webhooks.
+
+Monetization: 1. Convenience Fees per ticket. 2. Featured Listings for theater partners (Ads). 3. Subscription Model (e.g., "Movie Pass" for monthly users).
+
+
+
+Evaluation Summary (For Panel)
+Summary: The solution follows a cloud-native, microservices approach emphasizing high availability and transactional integrity using distributed locking.
+
+Strengths: Clear separation of B2B/B2C concerns; robust concurrency handling for seat bookings.
+
+Gaps: Needs more detail on legacy theater system integration (e.g., legacy SOAP/XML adapters).

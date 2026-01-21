@@ -1,0 +1,9 @@
+3.High-Level Project Plan (16-Week Estimate)
+
+This plan assumes a team of 6–8 engineers following an Agile/Scrum methodology.
+PhaseDurationKey DeliverablesPhase 1: Discovery
+2 WeeksFinalized Tech Stack, HLD/LLD, DB Schema Design.
+Phase 2: Foundation4 WeeksCore Microservices (Identity, Movie Catalog, Theater Onboarding).
+Phase 3: Core Logic4 WeeksBooking Engine, Redis Seat-Locking, Payment Integration.
+Phase 4: B2B/Admin3 WeeksPartner Dashboard, Bulk Inventory Upload, Discount Engine.
+Phase 5: QA & Pilot3 WeeksLoad Testing (JMeter), Security Audit, Beta launch in 1 city

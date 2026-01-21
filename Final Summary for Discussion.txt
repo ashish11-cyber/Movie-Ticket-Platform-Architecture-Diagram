@@ -1,0 +1,7 @@
+5. Final Summary for Discussion
+
+Domain Understanding: Strong. Acknowledges the difference between B2B (inventory management) and B2C (user experience/discounts).
+
+Ability to Solution: High. The use of Redis for distributed locking and Strategy Pattern for discounts shows senior-level architectural thinking.
+
+Ability to Lead: High. Provided a structured project plan and clear NFR considerations (OWASP, 99.99% availability).

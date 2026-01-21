@@ -1,0 +1,13 @@
+public interface DiscountStrategy {
+    double applyDiscount(BookingRequest request);
+}
+
+// 50% discount on the 3rd ticket
+public class ThirdTicketDiscount implements DiscountStrategy {
+    public double applyDiscount(BookingRequest request) {
+        if (request.getTicketCount() >= 3) {
+            return (request.getTicketPrice() * 0.5); 
+        }
+        return 0;
+    }
+}

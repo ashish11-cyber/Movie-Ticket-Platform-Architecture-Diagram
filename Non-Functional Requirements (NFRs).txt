@@ -1,0 +1,16 @@
+3.Non-Functional Requirements (NFRs)
+
+
+Scalability & Availability (99.99%)
+Multi-Region Deployment: Deploy across multiple AWS Regions (e.g., US-East, Mumbai) with Route 53 Global Server Load Balancing.
+
+Database Sharding: Shard the database by City_ID or Country_ID to prevent a single point of failure.
+
+Circuit Breakers: Use Resilience4j to prevent a failure in the Payment Gateway from crashing the entire Browse/Search service.
+
+Security (OWASP Top 10)
+Injection: Use Spring Data JPA (Prepared Statements) to prevent SQLi.
+
+Broken Access Control: Implement OAuth2/OIDC with JWT for stateless authentication.
+
+Data Masking: Mask PII (Phone/Email) in logs and use TLS 1.3 for data in transit.

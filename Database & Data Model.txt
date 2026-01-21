@@ -1,0 +1,8 @@
+4. Database & Data Model
+To ensure scalability, we use a Polyglot Persistence strategy:
+
+Relational (PostgreSQL): For the Booking and Transaction tables where consistency is non-negotiable.
+
+Key-Value (Redis): For SeatMap_Cache. When a user clicks a seat, it is locked in Redis for 10 minutes.
+
+Search (Elasticsearch): For the "Browse Movie" feature, allowing fast filtering by genre, language, and city.

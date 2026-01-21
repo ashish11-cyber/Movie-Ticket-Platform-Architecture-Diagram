@@ -1,0 +1,8 @@
+3. Key Talking Points for your Interview
+If the panel asks about your decisions, use these "Elevator Pitch" responses:
+
+On Concurrency: "I chose Redis for seat locking because hit-rates during movie launches are too high for a standard RDBMS to handle alone without locking the entire table."
+
+On Design Patterns: "The Strategy Pattern for discounts ensures that the business team can launch new 'Summer' or 'Partner' promos without us having to rewrite the core booking code."
+
+On Scalability: "By containerizing the service and using a managed Kubernetes environment, we can scale based on CPU/Memory spikes automatically during peak ticket-sale hours."

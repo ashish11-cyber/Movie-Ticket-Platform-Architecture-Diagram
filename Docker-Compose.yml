@@ -1,0 +1,29 @@
+version: '3.8'
+services:
+  # Database for Transactional Data (Bookings, Users)
+  postgres-db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: movie_booking_db
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+    ports:
+      - "5432:5432"
+
+  # Redis for Distributed Seat Locking (Concurrency Control)
+  redis-cache:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+  # The Ticket Booking Microservice
+  booking-service:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres-db
+      - redis-cache
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres-db:5432/movie_booking_db
+      SPRING_REDIS_HOST: redis-cache

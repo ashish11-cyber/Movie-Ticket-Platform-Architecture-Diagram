@@ -1,0 +1,10 @@
+3. Platform Provisioning (Architecture Artifact)
+
+
+To achieve the 99.99% availability and handle global release spikes, the infrastructure must be distributed.
+
+Global Traffic Management: Use AWS Route 53 to route users to the nearest healthy region (e.g., Mumbai for India, Virginia for US).
+
+Auto-Scaling: The Booking-Service should scale horizontally based on the number of active sessions, especially 30 minutes before a major movie release.
+
+Database Scaling: Use Read Replicas for the movie browsing service to offload traffic from the primary transactional database.

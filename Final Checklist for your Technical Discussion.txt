@@ -1,0 +1,7 @@
+Final Checklist for your Technical Discussion
+
+Transactional Control: Mention that you use Redis for speed (locking) and Postgres for truth (final booking).
+
+Scalability: Explain that since the service is stateless and defined in Docker, you can spin up 10 instances in seconds behind a Load Balancer during a major movie release.
+
+Security: State that your Docker images are scanned for vulnerabilities and use "Least Privilege" for DB users.

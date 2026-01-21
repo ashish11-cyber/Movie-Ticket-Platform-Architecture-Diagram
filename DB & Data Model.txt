@@ -1,0 +1,10 @@
+2. DB & Data Model: Seat Inventory
+
+
+For the "Write Scenario," managing seat inventory requires a clear relationship between the theater layout and the specific show instance.
+
+Key Data Decisions:
+
+Transactional Integrity: We use a status ENUM in the Seat_Inventory table: AVAILABLE, LOCKED, SOLD.
+
+Concurrency: When a user selects a seat, we execute a SELECT ... FOR UPDATE or use a Redis lock to prevent another user from selecting the same seat during the checkout flow.

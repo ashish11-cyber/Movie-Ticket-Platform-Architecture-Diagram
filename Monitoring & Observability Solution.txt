@@ -1,0 +1,9 @@
+3. Monitoring & Observability Solution
+
+To meet the 99.99% availability and logging requirements, you should propose an integrated monitoring stack.
+
+Prometheus: Scrapes metrics (e.g., "Active Bookings per second").
+
+Grafana: Provides the dashboard for the Ops team to visualize traffic spikes.
+
+ELK Stack: Aggregates logs from all containers to trace why a specific payment failed.

@@ -1,0 +1,12 @@
+4. Platform Provisioning & Data Model
+
+
+Core Data Entities 
+EntityKey Attributes
+TheaterID, Name, Location (Lat/Long), Partner_ID
+ShowID, Movie_ID, Theater_ID, StartTime, BasePriceSeatInventoryShow_ID, SeatNumber, Status (Available/Locked/Sold)BookingID, User_ID, Show_ID, TotalAmount, Status
+
+Monitoring & Log Analysis
+ELK Stack (Elasticsearch, Logstash, Kibana): For centralized logging and searching error patterns.
+Prometheus & Grafana: For real-time infrastructure metrics (CPU, RAM, Request Latency).
+Distributed Tracing: Jaeger or AWS X-Ray to track a request across multiple microservices.

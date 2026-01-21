@@ -1,0 +1,11 @@
+1. Solution Component Summaries
+
+Functional Features (Section 1)
+
+Summary: Implemented a robust booking engine using the Strategy Pattern for dynamic discounts and Distributed Locking via Redis to manage seat concurrency. The solution cleanly separates B2B inventory management from B2C booking flows.
+
+Strengths: Excellent use of design patterns to avoid "if-else" hell in pricing logic; strong grasp of race conditions in high-concurrency seat booking.
+
+Gaps: Could further detail the "Bulk Booking" logic for corporate clients (B2B).
+
+Proficiency Level: High

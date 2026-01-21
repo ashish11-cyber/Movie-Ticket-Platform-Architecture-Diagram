@@ -1,0 +1,13 @@
+2. Functional Implementation (Code Logic Design)
+
+
+
+
+Write Scenario: Seat Booking (Concurrency Control)
+To prevent "Double Booking," we use Distributed Locking via Redis.
+
+User selects seats -> System places a TTL (Time-to-Live) lock in Redis for 10 minutes.
+
+If payment is successful, the lock is converted to a permanent "Sold" status in PostgreSQL.
+
+If the timer expires or payment fails, the lock is released automatically.

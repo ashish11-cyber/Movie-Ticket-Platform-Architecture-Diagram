@@ -1,0 +1,73 @@
+1. High-Level Architecture & Technology Stack
+To achieve 99.99% availability and support global scaling, a Microservices Architecture is recommended.
+
+Language: Java 21 (LTS) with Spring Boot 3.x.
+
+Database: * PostgreSQL: For transactional data (Bookings, Users, Payments) to ensure ACID compliance.
+
+Redis: For seat locking (concurrency control) and caching movie schedules.
+
+MongoDB: For theater-specific metadata or flexible movie attributes.
+
+Messaging: Apache Kafka for asynchronous tasks (notifications, analytics, inventory updates).
+
+Cloud: AWS (EKS for orchestration, RDS for managed DB, CloudFront for global CDN).
+
+AI Integration: * Recommendation Engine: Using Python-based microservices (integrated via gRPC) to suggest movies based on user history.
+
+Dynamic Pricing: AI models to adjust "convenience fees" based on demand.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,9 @@
+Non-Functional Requirements (Section 1.1)
+
+Summary: Architecture addresses 99.99% availability through Multi-Region deployment and Circuit Breakers (Resilience4j). Security is baked in using OWASP principles and JWT-based identity management.
+
+Strengths: Proactive approach to platform availability and data protection; clear strategy for payment gateway integration.
+
+Gaps: Specifics on data residency/compliance (e.g., GDPR/DPDP) for international scaling could be expanded.
+
+Proficiency Level: High

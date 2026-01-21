@@ -1,0 +1,8 @@
+4. Summary for Technical Discussion
+Design Principle: Focused on Separation of Concerns. The B2B theater onboarding is isolated from the B2C booking flow to ensure partner updates don't impact customer uptime.
+Security: To protect against OWASP Top 10, all APIs are gated by an API Gateway implementing rate-limiting (to prevent DDoS) and JWT validation.
+Extensibility: New discount rules or payment gateways (PayPal, Stripe, UPI) can be added via new Strategy/Adapter classes without modifying existing core logic.Final Summary for the PanelMetricAssessmentDomain 
+UnderstandingHigh - Effectively addresses both B2B inventory and B2C logic.
+Ability to SolutionHigh - Uses modern patterns (Strategy, Distributed Locking).
+Communication Very Good - Structured, technical, and artifacts are clear.
+Suggested Role Senior Technical Architect / Lead Engineer.
